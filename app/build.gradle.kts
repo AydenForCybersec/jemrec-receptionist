@@ -326,9 +326,9 @@ dependencies {
     // reads 16384-byte pages and pageSizeCompat=0 with it, and
     // tools/check_16k_pages.py passes its libconscrypt_jni.so; paired and
     // connected through it on the Honor from a fresh setup.
-    implementation("org.conscrypt:conscrypt-android:2.9.0")
+    implementation("org.conscrypt:conscrypt-android:2.10.0")
 
-    implementation(platform("androidx.compose:compose-bom:2026.08.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.material3:material3")
     // Play and Share glyphs for the recordings list. The -core set, not
     // -extended: extended is thousands of vectors for the two we use.
@@ -339,7 +339,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
 
     // Playing a recording with the screen off: a media session in a service,
     // Android's documented route, under the system's media controls.
@@ -387,7 +387,7 @@ dependencies {
     testImplementation("org.robolectric:robolectric:4.18")
     testImplementation("io.github.takahirom.roborazzi:roborazzi:1.79.0")
     testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.79.0")
-    testImplementation(platform("androidx.compose:compose-bom:2026.08.00"))
+    testImplementation(platform("androidx.compose:compose-bom:2026.12.00"))
     testImplementation("androidx.compose.ui:ui-test-junit4")
     // WorkManager's test driver, for the keep-alive's and the USB watch's
     // doWork and for what each trigger enqueues: an in-process WorkManager
